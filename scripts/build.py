@@ -39,11 +39,11 @@ for p in [SKILL / "SKILL.md", *parts, ROOT / "README.md", *(ROOT / ".claude-plug
 if errors:
     sys.exit("FAILED\n- " + "\n- ".join(errors))
 
-with zipfile.ZipFile(dist / f"{NAME}-{version}.zip", "w", zipfile.ZIP_DEFLATED) as z:
+with zipfile.ZipFile(dist / f"{NAME}.zip", "w", zipfile.ZIP_DEFLATED) as z:
     for p in [ROOT / ".claude-plugin/plugin.json", ROOT / "README.md", SKILL / "SKILL.md", *parts]:
         z.write(p, f"{NAME}/{p.relative_to(ROOT)}")
 
-with zipfile.ZipFile(dist / f"{NAME}-{version}-skill.zip", "w", zipfile.ZIP_DEFLATED) as z:
+with zipfile.ZipFile(dist / f"{NAME}-skill.zip", "w", zipfile.ZIP_DEFLATED) as z:
     for p in [SKILL / "SKILL.md", *parts]:
         z.write(p, f"{NAME}/{p.relative_to(SKILL)}")
 
@@ -53,5 +53,5 @@ for p in parts:
     text = p.read_text("utf-8").strip()
     single.append(f"\n\n<!-- ===== FILE: {p.relative_to(SKILL)} ===== -->\n\n" +
                   (f"```html\n{text}\n```" if p.suffix == ".html" else text))
-(dist / f"{NAME}-{version}-single-file.md").write_text("\n".join(single) + "\n", "utf-8")
-print("OK", *sorted(p.name for p in dist.glob(f"{NAME}*")), sep="\n")
+(dist / f"{NAME}-single-file.md").write_text("\n".join(single) + "\n", "utf-8")
+print(f"OK {version}", *sorted(p.name for p in dist.glob(f"{NAME}*")), sep="\n")

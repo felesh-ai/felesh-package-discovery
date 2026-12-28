@@ -30,9 +30,11 @@ Ask first whether they can open a file where they are. When you give an HTML fil
 
 1. Start with **one** screen: the one they open most, at a real moment from their day. Use the device they told you they have at that moment.
 2. Fill it with believable content from their own story, using roles for the people around them ("the chef", "my brother") and invented names for customers and students, never a real person's name. The kit's music teacher is only a sample: keep none of its content or wording. No "Lorem ipsum" and no "Item 1".
-3. Before any side route, draw the two ends of the main problem: where the news enters, and what the last person sees. If you don't know how it enters, ask that instead of drawing it as done. Then add the screens needed to walk through one whole journey. Show each person's screen at the moment it first reaches them. Every screen can be reached by a tap inside the product. Every button and row must do something: open a screen or give a short answer. After an action, the next screen shows the new situation, never the old one again.
-4. Add the quiet day once the busy one is right.
-5. Stay under about eight screens. The aim is to agree on the experience, not to draw the whole product.
+3. Before any side route, draw the two ends of the main problem: where the news enters, and what the last person sees. If you don't know how it enters, ask that instead of drawing it as done. Then add the screens needed to walk through one whole journey. Show each person's screen at the moment it first reaches them. Every screen can be reached by a tap inside the product. The main button always opens a real next screen. Every other button and row opens a screen or gives a short answer. After an action, the next screen shows the new situation, never the old one again.
+4. **Replay their last bad day on the screens.** Take the real failure from C7 and walk it through: would this have caught it? If the mistake was the wrong knee, the screen says which knee. If it was a time zone, it shows both times. If it wouldn't have caught it, change the screen before you show it.
+5. **Tap through it yourself before you show it.** After each action, every screen and count tells the new truth: a "yes" from one person never shows another person's name. Nothing is sent, changed or approved on a screen without the yes they asked for in section 8.
+6. Add the quiet day once the busy one is right.
+7. Stay under about eight screens. The aim is to agree on the experience, not to draw the whole product.
 
 Use the language they speak. For Persian or Arabic, set `lang` and `dir="rtl"` on the `<html>` tag. The kit follows by itself.
 

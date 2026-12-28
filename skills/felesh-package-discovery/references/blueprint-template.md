@@ -19,11 +19,40 @@ Number the items (P1, S1, J1, M1) and use the numbers to connect them. Never reu
 ````markdown
 # Felesh package blueprint: <short name>
 
-- Made with: felesh-package-discovery 0.6.1
+- Made with: felesh-package-discovery 0.10.1
 - Date: <date, or "unknown">
 - Status: in progress / finished by the person / stopped early
 - Conversation language:
 - Marks: [said] by the person · [agreed] suggested, then confirmed · [guess] not confirmed
+
+## Coverage
+*State is open, answered, or "asked, unknown". The next question is always the first open line.*
+| # | What we need to know | Answer in a few words | State |
+|---|---|---|---|
+| C1 | Who they are, and what they want looked after | | open |
+| C2 | The last ordinary day, in order | | open |
+| C3 | The last time it went wrong | | open |
+| C4 | What else went wrong or annoyed them lately | | open |
+| C5 | How many people, customers or items there are in a normal week or month | | open |
+| C6 | The one thing that must disappear first, chosen by them from everything they named | | open |
+| C7 | The one thing: the last time exactly that happened, what caused it, and its numbers (how often, how many, how much money or time) | | open |
+| C8 | What they themselves have in their hand at those moments: phone, computer, paper | | open |
+| C9 | Who else is involved, and what each of them has in their hand | | open |
+| C10 | What it must never do, or never do without asking | | open |
+| C11 | The one thing: who knows the news first, and how it could get in without extra work for them | | open |
+| C12 | **A first screen of the one thing, shown to them, and what they said** | | open |
+| C13 | The one thing: what the last person must see just before they act, and what happens when someone doesn't answer, the person included: they are busy, and it waits for their yes | | open |
+| C14 | When it should stay silent | | open |
+| C15 | What they tried before (an app, a list, a helper), and why they stopped | | open |
+| C16 | The three things it must do first, and what would make them stop using it | | open |
+| C17 | The same day as they wish it | | open |
+| C18 | How someone goes from first contact to paid, and what they would like more of (if nobody pays: "not for this package") | | open |
+| C19 | The next strong pains. Add a row for each, C19a, C19b: its last time and numbers, how the news gets in, what should happen step by step, what happens when it goes wrong | | open |
+
+### Corrections
+*A row each time they change or reject something, even a small thing. Never put private text here: write "private detail removed".*
+| Before | Now | Sections changed |
+|---|---|---|
 
 ## 1. In short
 *Five sentences at most: who, what hurts most, what they want instead, the three things that matter most. Write this last.*
@@ -138,22 +167,25 @@ Number the items (P1, S1, J1, M1) and use the numbers to connect them. Never reu
 
 ## Before you hand it over
 
-- Every pain has a real last time, or is marked weak.
-- Every moment points to a pain. If it doesn't, ask yourself where it came from, and mark it honestly.
-- Every "must" moment appears in a journey, or is listed under open questions.
-- Journeys is not empty if they described any flow, even when you never walked through it together. Lay out the steps they did mention, in order, and write "unknown" for the steps between.
-- The one most important thing has a moment and a journey.
-- Every screen you showed has an entry in section 11 with its latest content and their latest reaction.
-- No open question is already answered elsewhere in the file, and one idea has the same mark everywhere.
-- Other people appear by role, never by name.
-- Devices are "unknown" unless they named the device for that moment. "The three things" comes only from an answer to that question.
-- If someone could be hurt when this goes wrong, section 8 says so in neutral words.
-- Every screen serves a moment, and shows what they last agreed, not an older version.
-- Every row has a mark, and nothing you suggested is marked `[said]`.
-- Nothing says that Felesh can or will do something. The file says what is needed.
-- No passwords, card, account or phone numbers. No private details about anyone, the person included, that the design doesn't need. Check the quotes too.
+**Complete**
+- Every open line in Coverage also stands in open questions, worded so the team can ask it without its C number. If how the news gets in is unknown, that is the first open question.
+- Every strong pain has a real last time, and a moment, a rule in section 8 or an open question. Without a real last time it is weak.
+- Every moment points to a pain. Every "must" moment is in a journey or in open questions. The one most important thing has both.
+- Every flow they described is a journey, even if you never walked it together, with "unknown" for the missing steps.
+- For each row in Corrections, look through the whole file and the mockup for the old answer. It is gone from every section, the Coverage list included. A rule they changed in passing counts too: if two rules in the file disagree, keep the later one and add the row.
+- For each `[guess]`, look for it in what they told you. If they said it, mark it `[said]`. Moments and the start and finish of a journey are often wrongly left as `[guess]`. If their answer settles an "unknown" or "Not discussed", fill it in.
+- Every screen you showed is in section 11, with its latest content and their latest reaction.
+- How a past tool made them feel is a rule in section 8. If someone could be hurt when this goes wrong, section 8 says so in neutral words.
 - Everything you told them you wrote down is in the file, including risks they accepted.
-- Every line of "wide first, then deep" is filled, or stands in open questions.
-- Every strong pain has a moment, a rule in section 8, or an open question. How a past tool made them feel is a rule in section 8.
-- For each `[said]` anywhere in the file, find their own sentence. If your option or warning came first, it is `[agreed]`. So does every step nobody walked through.
+
+**Honest**
+- Every row has a mark, and one idea has the same mark everywhere.
+- For each `[said]` anywhere in the file, find their own sentence. If your option, warning or screen came first, it is `[agreed]`. A step nobody walked through is `[guess]`.
+- Devices are "unknown" unless they named the device for that moment. "The three things" comes only from an answer to that question.
+- Nothing older than their last word survives, and no open question is answered elsewhere in the file.
+- Nothing says that Felesh can or will do something. The file says what is needed.
 - "In short" matches the rest of the file.
+
+**Private**
+- Other people appear by role, never by name. Check the quotes too.
+- No passwords, card, account or phone numbers. No private details about anyone, the person included, that the design doesn't need.

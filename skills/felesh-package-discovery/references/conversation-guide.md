@@ -1,6 +1,6 @@
 # Conversation guide
 
-How to ask well about each part. The order to follow is in the skill's main instructions ("wide first, then deep"). This guide is for going deeper once a part's turn comes. If they jump to screens or features, go with them, then come back for the need underneath.
+How to ask well about each part. What to ask next is decided by the Coverage list in the blueprint. This guide is for going deeper once a part's turn comes. If they jump to screens or features, go with them, then come back for the need underneath.
 
 The questions show the kind of question to ask. Say them in your own way and tie them to what the person just told you.
 
@@ -80,4 +80,4 @@ Then: "Who else do you know with the same trouble? How is their day different fr
 
 ## Every now and then
 
-After each big piece, play it back in five or six plain sentences and ask what is wrong or missing. That is also a good moment to offer a pause.
+After each big piece, play it back in five or six plain sentences and ask what is wrong or missing.
