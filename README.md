@@ -127,6 +127,8 @@ Leave out passwords, card numbers and other people's private details. The conver
 
 اول ببینید با کدوم برنامه کار می‌کنید:
 
+<div dir="rtl">
+
 | برنامه | کاری که می‌کنید |
 |---|---|
 | **Claude** | [نصب پلاگین](#نصب-توی-claude) |
@@ -137,6 +139,8 @@ Leave out passwords, card numbers and other people's private details. The conver
 | **Claude Code** یا **Codex** | [دو تا دستور](#نصب-توی-claude-code-و-codex) |
 | **بقیه** (Grok، DeepSeek و ...) | [فقط یه فایل بهش بدید](#بقیه‌ی-برنامه‌ها) |
 
+</div>
+
 ### نصب توی Claude
 
 یه بار روی کامپیوتر نصبش کنید، بعدش روی گوشی هم کار می‌کنه.
@@ -144,15 +148,23 @@ Leave out passwords, card numbers and other people's private details. The conver
 1. از منوی Claude برید به **Customize** و بعد **Plugins**.
 2. **Add** رو بزنید، بعد **Add marketplace** و بعد **Add from a repository**.
 3. این آدرس رو بذارید و تأیید کنید:
+   <div dir="ltr">
+
    ```
    https://github.com/felesh-ai/felesh-package-discovery
    ```
+
+   </div>
 4. گزینه‌ی **Sync automatically** رو روشن کنید تا نسخه‌های تازه خودشون بیان.
 5. توی فهرست، **felesh-package-discovery** رو پیدا کنید و اضافه‌اش کنید.
 6. یه چت تازه باز کنید و دقیقاً این جمله رو بفرستید:
+   <div dir="ltr">
+
    ```
    Use felesh-package-discovery. I want to shape Felesh for me.
    ```
+
+   </div>
 
 **با آدرس نشد؟** [این فایل ZIP](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery.zip) رو دانلود کنید و بازش نکنید. بعد از **Customize > Plugins > Add > Upload plugin** انتخابش کنید.
 
@@ -166,9 +178,13 @@ Leave out passwords, card numbers and other people's private details. The conver
 2. برید به [gemini.google.com](https://gemini.google.com). از منوی کنار **Customize** و بعد **Skills** رو بزنید. اگه **Customize** رو نمی‌بینید، اول **More** رو بزنید.
 3. **Create** و بعد **Upload** رو بزنید و فایل ZIP رو انتخاب کنید. بعد به ترتیب **Open**، **Upload** و **Create**.
 4. یه چت تازه باز کنید، علامت `/` رو بنویسید، **felesh-package-discovery** رو انتخاب کنید و این جمله رو بفرستید:
+   <div dir="ltr">
+
    ```
    Use felesh-package-discovery. I want to shape Felesh for me.
    ```
+
+   </div>
 
 ### نصب توی ChatGPT شخصی
 
@@ -177,9 +193,13 @@ Leave out passwords, card numbers and other people's private details. The conver
 1. [این فایل ZIP](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery-chatgpt-plugin.zip) رو دانلود کنید و بازش نکنید.
 2. سایت ChatGPT رو توی مرورگر باز کنید، برید به **Plugins** و **Add ZIP file** رو بزنید. بعد فایل رو انتخاب کنید.
 3. یه چت تازه باز کنید و این جمله رو بفرستید:
+   <div dir="ltr">
+
    ```
    Use felesh-package-discovery. I want to shape Felesh for me.
    ```
+
+   </div>
 
 **گزینه‌ی Add ZIP file رو ندارید یا خطا داد؟** [فقط یه فایل بهش بدید](#بقیه‌ی-برنامه‌ها). همون گفت‌وگو رو دارید.
 
@@ -190,9 +210,13 @@ Leave out passwords, card numbers and other people's private details. The conver
 1. [این فایل ZIP](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery-skill.zip) رو دانلود کنید و بازش نکنید.
 2. از منوی کنار **Plugins** و بعد برگه‌ی **Skills** رو باز کنید. **Add** و بعد **Upload from your computer** رو بزنید و فایل رو انتخاب کنید.
 3. یه چت تازه باز کنید، علامت `@` رو بنویسید، **felesh-package-discovery** رو انتخاب کنید و این جمله رو بفرستید:
+   <div dir="ltr">
+
    ```
    Use felesh-package-discovery. I want to shape Felesh for me.
    ```
+
+   </div>
 
 ### نصب توی Microsoft Copilot
 
@@ -201,9 +225,13 @@ Leave out passwords, card numbers and other people's private details. The conver
 1. [این فایل ZIP](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery-skill.zip) رو دانلود کنید و بازش نکنید.
 2. توی **Home** روی **Agents** راست‌کلیک کنید و **More agents** رو بزنید. بعد از **Add** گزینه‌ی **Upload skill** رو بزنید، فایل رو انتخاب کنید و ذخیره کنید.
 3. یه چت تازه باز کنید و این جمله رو بفرستید:
+   <div dir="ltr">
+
    ```
    Use felesh-package-discovery. I want to shape Felesh for me.
    ```
+
+   </div>
 
 ### بقیه‌ی برنامه‌ها
 
@@ -211,9 +239,13 @@ Leave out passwords, card numbers and other people's private details. The conver
 
 1. [این فایل](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery-single-file.md) رو دانلود کنید.
 2. یه چت تازه باز کنید، فایل رو بهش بدید و این جمله رو بفرستید:
+   <div dir="ltr">
+
    ```
    Follow this file and start.
    ```
+
+   </div>
 
 ### نصب توی Claude Code و Codex
 
@@ -238,9 +270,9 @@ codex plugin add felesh-package-discovery@felesh-package-discovery
 - پیام اول رو همون‌طور انگلیسی بفرستید. از پیام بعدی فارسی حرف بزنید.
 - هر بار یه سؤال می‌پرسه. از اتفاق‌های واقعی بگید: آخرین بار کی بود و چی شد.
 - هر وقت خسته شدید، بگید فایل رو تا همین‌جا بهتون بده و نگهش دارید. دفعه‌ی بعد همون فایل رو بهش بدید تا ادامه بده.
-- وقتی حرفتون تموم شد، بگید «تموم شد». فایل رو بخونید و مستقیم برای همون کسی از فلش بفرستید که این لینک رو بهتون داده.
+- وقتی حرفتون تموم شد، بگید «تموم شد». فایل رو بخونید و اگه چیزی زیادی خصوصیه، بگید برش داره. بعد مستقیم برای همون کسی از فلش بفرستید که این لینک رو بهتون داده. اگه فایل صفحه‌ها رو هم بهتون داد، اون رو هم بفرستید.
 
-**فایل رو اینجا توی گیت‌هاب نذارید،** چون این صفحه رو همه می‌بینن. رمز، شماره کارت و اطلاعات خصوصی بقیه رو هم ننویسید.
+**فایل رو اینجا توی گیت‌هاب نذارید،** چون این صفحه رو همه می‌بینن. رمز، شماره کارت و اطلاعات خصوصی بقیه رو هم ننویسید. حرف‌هاتون توی حساب خودتون می‌مونه و فلش فقط چیزی رو می‌بینه که خودتون بفرستید.
 
 ## For maintainers
 
