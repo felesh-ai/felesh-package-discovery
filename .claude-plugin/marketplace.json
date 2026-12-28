@@ -1,0 +1,12 @@
+{
+  "name": "felesh-package-discovery",
+  "owner": { "name": "Felesh" },
+  "description": "Shape a new Felesh package by talking about your own work or life.",
+  "plugins": [
+    {
+      "name": "felesh-package-discovery",
+      "source": "./",
+      "description": "A product conversation that turns one person's real needs, days and wishes into a blueprint for a new Felesh package."
+    }
+  ]
+}

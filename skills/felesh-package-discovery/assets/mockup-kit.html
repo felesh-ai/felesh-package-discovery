@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Felesh mockup</title>
+<style>
+/* Fixed look: keep as it is. Replace only the screens in <main>. */
+:root{--fg:#18181b;--soft-fg:#62626b;--line:#e4e4e7;--paper:#f4f4f2;--soft:#ededf0;--ink:#18181b;--accent:#465bd4;--ok:#15803d;--warn:#a8400a;--warn-bg:#fff0e0;--bad:#c81e1e;--bad-bg:#fee7e7}
+*{box-sizing:border-box;margin:0;min-width:0}
+body{background:#e4e4df;color:var(--fg);font:15px/1.55 Vazirmatn,system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;min-height:100vh}
+button{font:inherit;color:inherit;background:none;border:0;text-align:start;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+[hidden]{display:none!important}
+.bar{background:#000;color:#fff;display:flex;gap:4px;overflow-x:auto;padding:8px 12px}
+.bar button{flex:none;padding:6px 12px;border-radius:8px;font-size:13px;color:#c9c9cf}
+.bar button.on{background:#fff;color:#111}
+main{display:grid;place-items:center;padding:20px 12px}
+/* frames */
+.phone{width:min(390px,100%);height:780px;background:var(--paper);border:9px solid #0c0c0d;border-radius:48px;overflow:hidden}
+.phone .screen{height:100%;display:flex;flex-direction:column;padding:24px 14px 16px}
+.phone .scroll{flex:1;overflow-y:auto;padding-bottom:12px}
+.panel{width:min(1180px,100%);min-height:680px;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 20px 50px -30px #0006}
+.panel .screen{display:grid;grid-template-columns:220px minmax(0,1fr);min-height:680px}
+.side{background:#fafafa;border-inline-end:1px solid var(--line);padding:14px;display:flex;flex-direction:column;gap:4px}
+.side .item{padding:9px 10px;border-radius:9px;color:var(--soft-fg)}
+.side .item.on{background:#ececec;color:var(--fg);font-weight:600}
+.page{padding:26px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px;align-items:start}
+@media(max-width:800px){.panel .screen,.cols{grid-template-columns:minmax(0,1fr)}.side{border-inline-end:0;border-bottom:1px solid var(--line)}}
+/* pieces */
+.back{min-height:44px;padding:0 6px;color:var(--accent);font-weight:600}
+.hello{color:var(--soft-fg);font-size:14px;padding:0 6px}
+h1{font-size:26px;line-height:1.3;font-weight:750;padding:2px 6px 12px}
+h2{font-size:14px;font-weight:700;padding:16px 6px 8px}
+.did{margin:0 6px 12px;padding-inline-start:10px;border-inline-start:3px solid var(--accent);font-size:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:10px}
+.card p{margin:4px 0 12px}
+.row{width:100%;display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px;min-height:64px;margin-bottom:8px}
+.row .txt{flex:1}.row b{display:block;font-weight:600}.row small{color:var(--soft-fg);font-size:13px}
+.time{min-width:52px;text-align:center;font-weight:750;font-variant-numeric:tabular-nums;background:var(--soft);border-radius:11px;padding:8px 6px}
+.tag{flex:none;font-size:12px;font-weight:600;border-radius:99px;padding:3px 10px;background:var(--soft)}
+.tag.bad{background:var(--bad-bg);color:var(--bad)}.tag.warn{background:var(--warn-bg);color:var(--warn)}
+.big{font-size:32px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.3}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.btn{min-height:44px;padding:0 18px;border-radius:99px;border:1px solid #cfcfd4;background:#fff;font-weight:600}
+.btn.main{background:var(--ink);border-color:var(--ink);color:#fff}
+.wide{width:100%;text-align:center}
+.quiet{color:var(--soft-fg);text-align:center;padding:14px}
+.bubble{background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px 14px;margin:0 40px 8px 0;width:fit-content}
+[dir=rtl] .bubble{margin:0 0 8px 40px}
+.bubble.me{background:var(--ink);color:#fff;margin-inline-start:auto}
+.field{display:block;width:100%;font:inherit;border:1px solid #b9b9c0;border-radius:12px;padding:11px 12px;margin:4px 0 12px;background:#fff}
+#say{position:fixed;bottom:26px;left:50%;transform:translateX(-50%);background:#000;color:#fff;border-radius:12px;padding:12px 18px;max-width:90vw}
+</style>
+</head>
+<body>
+<nav class="bar" aria-label="Mockup screens"></nav>
+<main>
+<!-- SAMPLE: a music teacher. Replace every screen with the person's own. -->
+<div class="phone">
+  <section class="screen" id="today" data-title="Today">
+    <div class="scroll">
+      <p class="hello">Tuesday, 14:10</p>
+      <h1>4 lessons today, 1 thing needs you</h1>
+      <p class="did">Felesh reminded 3 parents this morning.</p>
+      <button class="row" data-go="gap"><span class="txt"><b>Sara cancelled 16:00</b><small>Omid is waiting for an hour this week</small></span><span class="tag warn">Waiting</span></button>
+      <h2>Next</h2>
+      <button class="row" data-go="lesson"><span class="time">15:00</span><span class="txt"><b>Nika</b><small>Last time: page 12, left hand slow</small></span></button>
+      <button class="row" data-say="This would open Parsa's lesson"><span class="time">17:00</span><span class="txt"><b>Parsa</b><small>First lesson</small></span></button>
+    </div>
+    <button class="btn main wide" data-say="Listening… say it, Felesh puts it in its place">Tell Felesh</button>
+  </section>
+  <section class="screen" id="gap" data-title="An empty hour">
+    <button class="back" data-go="today">Back</button>
+    <div class="scroll">
+      <h1>Offer 16:00 to Omid?</h1>
+      <div class="card"><p>His mother asked for an extra hour on Sunday. He is free on Tuesdays.</p>
+        <label>Message<textarea class="field" rows="3">Hello, an hour opened today at 16:00. Would Omid like it?</textarea></label>
+        <div class="acts"><button class="btn main" data-say="Sent. Next: Nika at 15:00">Send</button><button class="btn" data-go="today">Leave it empty</button></div></div>
+    </div>
+  </section>
+  <section class="screen" id="lesson" data-title="A lesson">
+    <button class="back" data-go="today">Back</button>
+    <div class="scroll">
+      <h1>Nika, 15:00</h1>
+      <div class="card"><small>Last week</small><p>Page 12. Left hand slow. Asked for a happier song.</p><button class="btn" data-say="Listening…">Say what happened today</button></div>
+      <button class="row" data-say="This would open her payments"><span class="txt"><b>This month is paid</b><small>Next: 1 February</small></span></button>
+    </div>
+  </section>
+  <section class="screen" id="quiet" data-title="A quiet day">
+    <div class="scroll"><p class="hello">Friday</p><h1>Nothing needs you today</h1><p class="quiet">Next lesson: Saturday 15:00, Nika</p></div>
+    <button class="btn main wide" data-say="Listening…">Tell Felesh</button>
+  </section>
+</div>
+<div class="panel">
+  <section class="screen" id="month" data-title="The month (computer)">
+    <nav class="side"><button class="btn main wide" data-say="Listening…">Tell Felesh</button><button class="item" data-go="today">Today</button><button class="item on">The month</button><button class="item" data-say="This would open all students">Students</button></nav>
+    <div class="page"><p class="hello">January</p><h1>2 families have not paid yet</h1>
+      <div class="cols"><div>
+        <button class="row" data-say="This would open the reminder, ready to send"><span class="txt"><b>Parsa's family</b><small>9 days late, not reminded yet</small></span><span class="tag bad">Late</span></button>
+        <button class="row" data-say="This would open Omid's payments"><span class="txt"><b>Omid's family</b><small>Due tomorrow</small></span><span class="tag warn">Waiting</span></button></div>
+        <div class="card"><small>Received this month</small><div class="big">18 of 20</div><small>Same day last month: 17</small></div></div></div>
+  </section>
+</div>
+</main>
+<div id="say" role="status" hidden></div>
+<script>
+const screens=[...document.querySelectorAll('.screen')],bar=document.querySelector('.bar'),say=document.getElementById('say');let timer;
+function go(id){
+  if(!screens.some(s=>s.id===id))return tell('Missing screen: '+id);
+  screens.forEach(s=>s.hidden=s.id!==id);
+  document.querySelectorAll('.phone,.panel').forEach(f=>f.hidden=!f.querySelector('.screen:not([hidden])'));
+  [...bar.children].forEach(b=>b.classList.toggle('on',b.dataset.go===id));
+}
+function tell(t){say.textContent=t;say.hidden=false;clearTimeout(timer);timer=setTimeout(()=>say.hidden=true,2600)}
+screens.forEach(s=>{const b=document.createElement('button');b.textContent=s.dataset.title;b.dataset.go=s.id;bar.append(b)});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-say]');if(!b)return;if(b.dataset.say)tell(b.dataset.say);if(b.dataset.go)go(b.dataset.go)});
+go(screens[0].id);
+</script>
+</body>
+</html>
