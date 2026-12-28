@@ -10,9 +10,13 @@ You don't need to know anything about Felesh or about software. Talk in any lang
 
 | You use | Do this |
 |---|---|
-| **Claude** (web or desktop) | [Add it from this page's address](#claude) |
-| **ChatGPT, Gemini or another AI app** | [Download one file and attach it to a chat](#chatgpt-gemini-and-other-ai-apps) |
-| **Claude Code** | [Two commands](#claude-code) |
+| **Claude** (web or desktop) | [Add it as a plugin](#claude) |
+| **Gemini** (personal account, 18+) | [Add it as a skill](#gemini) |
+| **ChatGPT** Free, Go, Plus or Pro | [Attach one file to a chat](#any-other-ai-app) |
+| **ChatGPT** Business, Enterprise, Healthcare or Edu | [Add it as a skill](#chatgpt-at-work-or-school) |
+| **Microsoft Copilot** Premium | [Add it as a skill](#microsoft-copilot-premium) |
+| **Claude Code** or **Codex** | [Two commands](#claude-code-and-codex) |
+| **Anything else** (Grok, DeepSeek, Copilot Basic, ...) | [Attach one file to a chat](#any-other-ai-app) |
 
 ### Claude
 
@@ -33,7 +37,41 @@ The first message matters. Without the name, Claude may just start giving advice
 
 **It is refused or missing?** Turn on **Settings > Capabilities > Code execution and file creation**, then try again.
 
-### ChatGPT, Gemini and other AI apps
+### Gemini
+
+Do this once on a computer. Afterwards the skill also works in the phone app.
+
+1. Download [felesh-package-discovery-skill.zip](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery-skill.zip). Don't unzip it.
+2. Open [gemini.google.com](https://gemini.google.com). In the sidebar choose **Customize** (under **More** if you don't see it), then **Skills**.
+3. Choose **Create > Upload**, pick the ZIP file, then **Open**, **Upload** and **Create**.
+4. Start a new chat, type `/`, choose **felesh-package-discovery** and send:
+   ```
+   Use felesh-package-discovery. I want to shape Felesh for me.
+   ```
+
+### ChatGPT at work or school
+
+For Business, Enterprise, Healthcare and Edu. Your admin may have turned uploads off.
+
+1. Download [felesh-package-discovery-skill.zip](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery-skill.zip). Don't unzip it.
+2. In the sidebar open **Plugins**, then the **Skills** tab, then **Add > Upload from your computer**.
+3. Start a new chat, type `@`, choose **felesh-package-discovery** and send:
+   ```
+   Use felesh-package-discovery. I want to shape Felesh for me.
+   ```
+
+### Microsoft Copilot Premium
+
+1. Download [felesh-package-discovery-skill.zip](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery-skill.zip). Don't unzip it.
+2. In Copilot open **Home**, right-click **Agents** and choose **More agents**. Then choose **Add > Upload skill**, pick the ZIP file and save.
+3. Start a new chat and send:
+   ```
+   Use felesh-package-discovery. I want to shape Felesh for me.
+   ```
+
+### Any other AI app
+
+Nothing to install. This also works if one of the ways above doesn't.
 
 1. Download [felesh-package-discovery-single-file.md](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery-single-file.md).
 2. Start a new chat, attach the file and send:
@@ -41,16 +79,19 @@ The first message matters. Without the name, Claude may just start giving advice
    Follow this file and start.
    ```
 
-On ChatGPT Business, Enterprise and Edu you can instead upload [felesh-package-discovery-skill.zip](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery-skill.zip) under **Plugins > Skills > Add > Upload from your computer**.
-
-### Claude Code
+### Claude Code and Codex
 
 ```
 claude plugin marketplace add felesh-ai/felesh-package-discovery
 claude plugin install felesh-package-discovery@felesh-package-discovery
 ```
 
-Then start `claude` and send the same first message as in Claude.
+```
+codex plugin marketplace add felesh-ai/felesh-package-discovery
+codex plugin add felesh-package-discovery@felesh-package-discovery
+```
+
+Then start `claude` or `codex` and send the same first message as in Claude.
 
 ## What the conversation is like
 
@@ -71,7 +112,76 @@ Leave out passwords, card numbers and other people's private details. The conver
 
 با یه هوش مصنوعی درباره‌ی کار یا زندگیتون حرف می‌زنید و آخرش یه فایل می‌گیرید که می‌گه فلش باید چطور به کارتون بیاد. لازم نیست چیزی از فلش یا نرم‌افزار بدونید.
 
-**با ChatGPT، Gemini یا هر هوش مصنوعی دیگه**
+اول ببینید با کدوم برنامه کار می‌کنید:
+
+| برنامه | کاری که می‌کنید |
+|---|---|
+| **Claude** | [نصب پلاگین](#نصب-توی-claude) |
+| **Gemini** (حساب شخصی، بالای ۱۸ سال) | [نصب مهارت (Skill)](#نصب-توی-gemini) |
+| **ChatGPT** رایگان، Go، Plus یا Pro | [فقط یه فایل بهش بدید](#chatgpt-شخصی-و-بقیه‌ی-برنامه‌ها) |
+| **ChatGPT** سازمانی یا دانشگاهی | [نصب مهارت (Skill)](#نصب-توی-chatgpt-سازمانی) |
+| **Microsoft Copilot** نسخه‌ی Premium | [نصب مهارت (Skill)](#نصب-توی-microsoft-copilot) |
+| **Claude Code** یا **Codex** | [دو تا دستور](#نصب-توی-claude-code-و-codex) |
+| **بقیه** (Grok، DeepSeek و ...) | [فقط یه فایل بهش بدید](#chatgpt-شخصی-و-بقیه‌ی-برنامه‌ها) |
+
+### نصب توی Claude
+
+یه بار روی کامپیوتر نصبش کنید، بعدش روی گوشی هم کار می‌کنه.
+
+1. از منوی Claude برید به **Customize** و بعد **Plugins**.
+2. **Add** رو بزنید، بعد **Add marketplace** و بعد **Add from a repository**.
+3. این آدرس رو بذارید و تأیید کنید:
+   ```
+   https://github.com/felesh-ai/felesh-package-discovery
+   ```
+4. گزینه‌ی **Sync automatically** رو روشن کنید تا نسخه‌های تازه خودشون بیان.
+5. توی فهرست، **felesh-package-discovery** رو پیدا کنید و اضافه‌اش کنید.
+6. یه چت تازه باز کنید و دقیقاً این جمله رو بفرستید:
+   ```
+   Use felesh-package-discovery. I want to shape Felesh for me.
+   ```
+
+**با آدرس نشد؟** [این فایل ZIP](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery.zip) رو دانلود کنید و بازش نکنید. بعد از **Customize > Plugins > Add > Upload plugin** انتخابش کنید.
+
+**باز هم نشد؟** توی **Settings > Capabilities** گزینه‌ی **Code execution and file creation** رو روشن کنید و دوباره امتحان کنید.
+
+### نصب توی Gemini
+
+یه بار روی کامپیوتر نصبش کنید، بعدش روی گوشی هم کار می‌کنه.
+
+1. [این فایل ZIP](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery-skill.zip) رو دانلود کنید و بازش نکنید.
+2. برید به [gemini.google.com](https://gemini.google.com). از منوی کنار **Customize** و بعد **Skills** رو بزنید. اگه **Customize** رو نمی‌بینید، اول **More** رو بزنید.
+3. **Create** و بعد **Upload** رو بزنید و فایل ZIP رو انتخاب کنید. بعد به ترتیب **Open**، **Upload** و **Create**.
+4. یه چت تازه باز کنید، علامت `/` رو بنویسید، **felesh-package-discovery** رو انتخاب کنید و این جمله رو بفرستید:
+   ```
+   Use felesh-package-discovery. I want to shape Felesh for me.
+   ```
+
+### نصب توی ChatGPT سازمانی
+
+برای نسخه‌های Business، Enterprise، Healthcare و Edu. ممکنه مدیر سازمانتون این امکان رو بسته باشه.
+
+1. [این فایل ZIP](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery-skill.zip) رو دانلود کنید و بازش نکنید.
+2. از منوی کنار **Plugins** و بعد برگه‌ی **Skills** رو باز کنید. **Add** و بعد **Upload from your computer** رو بزنید و فایل رو انتخاب کنید.
+3. یه چت تازه باز کنید، علامت `@` رو بنویسید، **felesh-package-discovery** رو انتخاب کنید و این جمله رو بفرستید:
+   ```
+   Use felesh-package-discovery. I want to shape Felesh for me.
+   ```
+
+### نصب توی Microsoft Copilot
+
+فقط برای نسخه‌ی Premium.
+
+1. [این فایل ZIP](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery-skill.zip) رو دانلود کنید و بازش نکنید.
+2. توی **Home** روی **Agents** راست‌کلیک کنید و **More agents** رو بزنید. بعد از **Add** گزینه‌ی **Upload skill** رو بزنید، فایل رو انتخاب کنید و ذخیره کنید.
+3. یه چت تازه باز کنید و این جمله رو بفرستید:
+   ```
+   Use felesh-package-discovery. I want to shape Felesh for me.
+   ```
+
+### ChatGPT شخصی و بقیه‌ی برنامه‌ها
+
+اینجا نصب لازم نیست. اگه یکی از راه‌های بالا هم جواب نداد، همین کار رو بکنید.
 
 1. [این فایل](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery-single-file.md) رو دانلود کنید.
 2. یه چت تازه باز کنید، فایل رو بهش بدید و این جمله رو بفرستید:
@@ -79,18 +189,30 @@ Leave out passwords, card numbers and other people's private details. The conver
    Follow this file and start.
    ```
 
-**با Claude**
+### نصب توی Claude Code و Codex
 
-1. برید به **Customize > Plugins > Add > Add marketplace > Add from a repository** و این آدرس رو بذارید، بعد **felesh-package-discovery** رو اضافه کنید:
-   ```
-   https://github.com/felesh-ai/felesh-package-discovery
-   ```
-2. یه چت تازه باز کنید و این جمله رو بفرستید:
-   ```
-   Use felesh-package-discovery. I want to shape Felesh for me.
-   ```
+برای Claude Code این دو تا دستور رو توی ترمینال بزنید:
 
-بعدش فارسی حرف بزنید. هر بار یه سؤال می‌پرسه. وقتی حرفتون تموم شد، بگید «تموم شد» و فایل رو برای همون کسی از فلش بفرستید که این لینک رو بهتون داده.
+```
+claude plugin marketplace add felesh-ai/felesh-package-discovery
+claude plugin install felesh-package-discovery@felesh-package-discovery
+```
+
+برای Codex این دو تا:
+
+```
+codex plugin marketplace add felesh-ai/felesh-package-discovery
+codex plugin add felesh-package-discovery@felesh-package-discovery
+```
+
+بعد `claude` یا `codex` رو اجرا کنید و همون جمله‌ی مرحله‌ی ۶ بخش Claude رو بفرستید.
+
+### موقع حرف زدن و بعدش
+
+- پیام اول رو همون‌طور انگلیسی بفرستید. از پیام بعدی فارسی حرف بزنید.
+- هر بار یه سؤال می‌پرسه. از اتفاق‌های واقعی بگید: آخرین بار کی بود و چی شد.
+- هر وقت خسته شدید، بگید فایل رو تا همین‌جا بهتون بده و نگهش دارید. دفعه‌ی بعد همون فایل رو بهش بدید تا ادامه بده.
+- وقتی حرفتون تموم شد، بگید «تموم شد». فایل رو بخونید و مستقیم برای همون کسی از فلش بفرستید که این لینک رو بهتون داده.
 
 **فایل رو اینجا توی گیت‌هاب نذارید،** چون این صفحه رو همه می‌بینن. رمز، شماره کارت و اطلاعات خصوصی بقیه رو هم ننویسید.
 

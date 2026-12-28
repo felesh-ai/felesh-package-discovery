@@ -19,7 +19,7 @@ Number the items (P1, S1, J1, M1) and use the numbers to connect them. Never reu
 ````markdown
 # Felesh package blueprint: <short name>
 
-- Made with: felesh-package-discovery 0.10.1
+- Made with: felesh-package-discovery 0.10.2
 - Date: <date, or "unknown">
 - Status: in progress / finished by the person / stopped early
 - Conversation language:

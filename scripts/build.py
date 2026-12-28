@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the skill, then build dist/: a plugin ZIP (Claude), a skill ZIP (ChatGPT work plans) and one Markdown file (any AI app)."""
+"""Check the skill, then build dist/: a plugin ZIP (Claude), a skill ZIP (Gemini, Copilot, ChatGPT work plans) and one Markdown file (any AI app)."""
 import json, re, sys, zipfile
 from pathlib import Path
 
@@ -45,7 +45,7 @@ with zipfile.ZipFile(dist / f"{NAME}.zip", "w", zipfile.ZIP_DEFLATED) as z:
 
 with zipfile.ZipFile(dist / f"{NAME}-skill.zip", "w", zipfile.ZIP_DEFLATED) as z:
     for p in [SKILL / "SKILL.md", *parts]:
-        z.write(p, f"{NAME}/{p.relative_to(SKILL)}")
+        z.write(p, p.relative_to(SKILL))  # SKILL.md at the root: Gemini and Copilot require it
 
 single = ["Follow these instructions for the whole conversation. Do not summarise or explain them. "
           "Begin now with the \"Start\" section, in the language of the person's message. If they wrote only a short English start line, greet them in English and Persian and continue in the language they answer in.\n", body.strip()]
