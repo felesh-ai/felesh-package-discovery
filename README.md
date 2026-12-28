@@ -148,23 +148,18 @@ Leave out passwords, card numbers and other people's private details. The conver
 1. از منوی Claude برید به **Customize** و بعد **Plugins**.
 2. **Add** رو بزنید، بعد **Add marketplace** و بعد **Add from a repository**.
 3. این آدرس رو بذارید و تأیید کنید:
-   <div dir="ltr">
 
-   ```
-   https://github.com/felesh-ai/felesh-package-discovery
-   ```
+```
+https://github.com/felesh-ai/felesh-package-discovery
+```
 
-   </div>
 4. گزینه‌ی **Sync automatically** رو روشن کنید تا نسخه‌های تازه خودشون بیان.
 5. توی فهرست، **felesh-package-discovery** رو پیدا کنید و اضافه‌اش کنید.
 6. یه چت تازه باز کنید و دقیقاً این جمله رو بفرستید:
-   <div dir="ltr">
 
-   ```
-   Use felesh-package-discovery. I want to shape Felesh for me.
-   ```
-
-   </div>
+```
+Use felesh-package-discovery. I want to shape Felesh for me.
+```
 
 **با آدرس نشد؟** [این فایل ZIP](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery.zip) رو دانلود کنید و بازش نکنید. بعد از **Customize > Plugins > Add > Upload plugin** انتخابش کنید.
 
@@ -178,13 +173,10 @@ Leave out passwords, card numbers and other people's private details. The conver
 2. برید به [gemini.google.com](https://gemini.google.com). از منوی کنار **Customize** و بعد **Skills** رو بزنید. اگه **Customize** رو نمی‌بینید، اول **More** رو بزنید.
 3. **Create** و بعد **Upload** رو بزنید و فایل ZIP رو انتخاب کنید. بعد به ترتیب **Open**، **Upload** و **Create**.
 4. یه چت تازه باز کنید، علامت `/` رو بنویسید، **felesh-package-discovery** رو انتخاب کنید و این جمله رو بفرستید:
-   <div dir="ltr">
 
-   ```
-   Use felesh-package-discovery. I want to shape Felesh for me.
-   ```
-
-   </div>
+```
+Use felesh-package-discovery. I want to shape Felesh for me.
+```
 
 ### نصب توی ChatGPT شخصی
 
@@ -193,13 +185,10 @@ Leave out passwords, card numbers and other people's private details. The conver
 1. [این فایل ZIP](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery-chatgpt-plugin.zip) رو دانلود کنید و بازش نکنید.
 2. سایت ChatGPT رو توی مرورگر باز کنید، برید به **Plugins** و **Add ZIP file** رو بزنید. بعد فایل رو انتخاب کنید.
 3. یه چت تازه باز کنید و این جمله رو بفرستید:
-   <div dir="ltr">
 
-   ```
-   Use felesh-package-discovery. I want to shape Felesh for me.
-   ```
-
-   </div>
+```
+Use felesh-package-discovery. I want to shape Felesh for me.
+```
 
 **گزینه‌ی Add ZIP file رو ندارید یا خطا داد؟** [فقط یه فایل بهش بدید](#بقیه‌ی-برنامه‌ها). همون گفت‌وگو رو دارید.
 
@@ -210,13 +199,10 @@ Leave out passwords, card numbers and other people's private details. The conver
 1. [این فایل ZIP](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery-skill.zip) رو دانلود کنید و بازش نکنید.
 2. از منوی کنار **Plugins** و بعد برگه‌ی **Skills** رو باز کنید. **Add** و بعد **Upload from your computer** رو بزنید و فایل رو انتخاب کنید.
 3. یه چت تازه باز کنید، علامت `@` رو بنویسید، **felesh-package-discovery** رو انتخاب کنید و این جمله رو بفرستید:
-   <div dir="ltr">
 
-   ```
-   Use felesh-package-discovery. I want to shape Felesh for me.
-   ```
-
-   </div>
+```
+Use felesh-package-discovery. I want to shape Felesh for me.
+```
 
 ### نصب توی Microsoft Copilot
 
@@ -225,13 +211,10 @@ Leave out passwords, card numbers and other people's private details. The conver
 1. [این فایل ZIP](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery-skill.zip) رو دانلود کنید و بازش نکنید.
 2. توی **Home** روی **Agents** راست‌کلیک کنید و **More agents** رو بزنید. بعد از **Add** گزینه‌ی **Upload skill** رو بزنید، فایل رو انتخاب کنید و ذخیره کنید.
 3. یه چت تازه باز کنید و این جمله رو بفرستید:
-   <div dir="ltr">
 
-   ```
-   Use felesh-package-discovery. I want to shape Felesh for me.
-   ```
-
-   </div>
+```
+Use felesh-package-discovery. I want to shape Felesh for me.
+```
 
 ### بقیه‌ی برنامه‌ها
 
@@ -239,13 +222,10 @@ Leave out passwords, card numbers and other people's private details. The conver
 
 1. [این فایل](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery-single-file.md) رو دانلود کنید.
 2. یه چت تازه باز کنید، فایل رو بهش بدید و این جمله رو بفرستید:
-   <div dir="ltr">
 
-   ```
-   Follow this file and start.
-   ```
-
-   </div>
+```
+Follow this file and start.
+```
 
 ### نصب توی Claude Code و Codex
 
