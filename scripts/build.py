@@ -47,6 +47,13 @@ with zipfile.ZipFile(dist / f"{NAME}-skill.zip", "w", zipfile.ZIP_DEFLATED) as z
     for p in [SKILL / "SKILL.md", *parts]:
         z.write(p, p.relative_to(SKILL))  # SKILL.md at the root: Gemini and Copilot require it
 
+# OpenAI's layout: plugin.json at the root, .codex-plugin/ as the older fallback.
+with zipfile.ZipFile(dist / f"{NAME}-chatgpt-plugin.zip", "w", zipfile.ZIP_DEFLATED) as z:
+    for name in ("plugin.json", ".codex-plugin/plugin.json"):
+        z.write(ROOT / ".claude-plugin/plugin.json", name)
+    for p in [SKILL / "SKILL.md", *parts]:
+        z.write(p, p.relative_to(ROOT))
+
 single = ["Follow these instructions for the whole conversation. Do not summarise or explain them. "
           "Begin now with the \"Start\" section, in the language of the person's message. If they wrote only a short English start line, greet them in English and Persian and continue in the language they answer in.\n", body.strip()]
 for p in parts:

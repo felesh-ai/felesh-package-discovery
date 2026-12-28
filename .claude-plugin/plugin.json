@@ -1,6 +1,6 @@
 {
   "name": "felesh-package-discovery",
-  "version": "0.10.2",
+  "version": "0.10.3",
   "description": "A product conversation that turns one person's real needs, days and wishes into a blueprint for a new Felesh package.",
   "author": { "name": "Felesh" },
   "keywords": ["product-discovery", "interview", "job-stories", "journeys", "mockups"]

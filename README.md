@@ -12,7 +12,7 @@ You don't need to know anything about Felesh or about software. Talk in any lang
 |---|---|
 | **Claude** (web or desktop) | [Add it as a plugin](#claude) |
 | **Gemini** (personal account, 18+) | [Add it as a skill](#gemini) |
-| **ChatGPT** Free, Go, Plus or Pro | [Attach one file to a chat](#any-other-ai-app) |
+| **ChatGPT** Free, Go, Plus or Pro | [Add it as a plugin, if your account has the option](#chatgpt-personal-account) |
 | **ChatGPT** Business, Enterprise, Healthcare or Edu | [Add it as a skill](#chatgpt-at-work-or-school) |
 | **Microsoft Copilot** Premium | [Add it as a skill](#microsoft-copilot-premium) |
 | **Claude Code** or **Codex** | [Two commands](#claude-code-and-codex) |
@@ -48,6 +48,19 @@ Do this once on a computer. Afterwards the skill also works in the phone app.
    ```
    Use felesh-package-discovery. I want to shape Felesh for me.
    ```
+
+### ChatGPT, personal account
+
+For Free, Go, Plus and Pro. OpenAI doesn't show this option on every account.
+
+1. Download [felesh-package-discovery-chatgpt-plugin.zip](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery-chatgpt-plugin.zip). Don't unzip it.
+2. Open ChatGPT in a web browser, go to **Plugins** and choose **Add ZIP file**. Pick the ZIP file.
+3. Start a new chat and send:
+   ```
+   Use felesh-package-discovery. I want to shape Felesh for me.
+   ```
+
+**No "Add ZIP file", or an error?** [Attach one file to a chat](#any-other-ai-app) instead. You get the same conversation.
 
 ### ChatGPT at work or school
 
@@ -118,11 +131,11 @@ Leave out passwords, card numbers and other people's private details. The conver
 |---|---|
 | **Claude** | [نصب پلاگین](#نصب-توی-claude) |
 | **Gemini** (حساب شخصی، بالای ۱۸ سال) | [نصب مهارت (Skill)](#نصب-توی-gemini) |
-| **ChatGPT** رایگان، Go، Plus یا Pro | [فقط یه فایل بهش بدید](#chatgpt-شخصی-و-بقیه‌ی-برنامه‌ها) |
+| **ChatGPT** رایگان، Go، Plus یا Pro | [نصب پلاگین، اگه حسابتون این گزینه رو داره](#نصب-توی-chatgpt-شخصی) |
 | **ChatGPT** سازمانی یا دانشگاهی | [نصب مهارت (Skill)](#نصب-توی-chatgpt-سازمانی) |
 | **Microsoft Copilot** نسخه‌ی Premium | [نصب مهارت (Skill)](#نصب-توی-microsoft-copilot) |
 | **Claude Code** یا **Codex** | [دو تا دستور](#نصب-توی-claude-code-و-codex) |
-| **بقیه** (Grok، DeepSeek و ...) | [فقط یه فایل بهش بدید](#chatgpt-شخصی-و-بقیه‌ی-برنامه‌ها) |
+| **بقیه** (Grok، DeepSeek و ...) | [فقط یه فایل بهش بدید](#بقیه‌ی-برنامه‌ها) |
 
 ### نصب توی Claude
 
@@ -157,6 +170,19 @@ Leave out passwords, card numbers and other people's private details. The conver
    Use felesh-package-discovery. I want to shape Felesh for me.
    ```
 
+### نصب توی ChatGPT شخصی
+
+برای نسخه‌های رایگان، Go، Plus و Pro. این گزینه توی همه‌ی حساب‌ها نیست.
+
+1. [این فایل ZIP](https://github.com/felesh-ai/felesh-package-discovery/releases/latest/download/felesh-package-discovery-chatgpt-plugin.zip) رو دانلود کنید و بازش نکنید.
+2. سایت ChatGPT رو توی مرورگر باز کنید، برید به **Plugins** و **Add ZIP file** رو بزنید. بعد فایل رو انتخاب کنید.
+3. یه چت تازه باز کنید و این جمله رو بفرستید:
+   ```
+   Use felesh-package-discovery. I want to shape Felesh for me.
+   ```
+
+**گزینه‌ی Add ZIP file رو ندارید یا خطا داد؟** [فقط یه فایل بهش بدید](#بقیه‌ی-برنامه‌ها). همون گفت‌وگو رو دارید.
+
 ### نصب توی ChatGPT سازمانی
 
 برای نسخه‌های Business، Enterprise، Healthcare و Edu. ممکنه مدیر سازمانتون این امکان رو بسته باشه.
@@ -179,7 +205,7 @@ Leave out passwords, card numbers and other people's private details. The conver
    Use felesh-package-discovery. I want to shape Felesh for me.
    ```
 
-### ChatGPT شخصی و بقیه‌ی برنامه‌ها
+### بقیه‌ی برنامه‌ها
 
 اینجا نصب لازم نیست. اگه یکی از راه‌های بالا هم جواب نداد، همین کار رو بکنید.
 
@@ -222,7 +248,7 @@ codex plugin add felesh-package-discovery@felesh-package-discovery
 python3 scripts/build.py
 ```
 
-This checks the skill and writes the three download files to `dist/`, which is not in git. To release:
+This checks the skill and writes the four download files to `dist/`, which is not in git. To release:
 
 1. Change the version in `.claude-plugin/plugin.json` and in `references/blueprint-template.md`. The build fails if they differ.
 2. Build, commit and push.
@@ -230,5 +256,7 @@ This checks the skill and writes the three download files to `dist/`, which is n
    ```
    gh release create v<version> dist/*
    ```
+
+To spare Gemini users the upload, add the skill to your own Gemini account and share it with them by email from the Gemini web app, as **Viewer**.
 
 Everyone can read this repository. Keep client names, blueprints, internal records and plans out of it.
