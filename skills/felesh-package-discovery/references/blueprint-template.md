@@ -7,7 +7,7 @@ Copy everything under "The file" and fill it as the conversation goes. Keep the 
 | Mark | Meaning |
 |---|---|
 | `[said]` | The person said it themselves, without you suggesting it |
-| `[agreed]` | You suggested it or worked it out, and they clearly agreed |
+| `[agreed]` | You suggested it, raised it or offered it as an option, and they clearly agreed |
 | `[guess]` | You think so. They have not confirmed it |
 
 Put a mark at the end of every row and every bullet. Silence is not agreement.
@@ -19,7 +19,7 @@ Number the items (P1, S1, J1, M1) and use the numbers to connect them. Never reu
 ````markdown
 # Felesh package blueprint: <short name>
 
-- Made with: felesh-package-discovery 0.1.0
+- Made with: felesh-package-discovery 0.6.1
 - Date: <date, or "unknown">
 - Status: in progress / finished by the person / stopped early
 - Conversation language:
@@ -34,9 +34,10 @@ Number the items (P1, S1, J1, M1) and use the numbers to connect them. Never reu
 - What they do, and at what size (people, customers, items in a week):
 - What they use today, and what they pay for it:
 - Who it is not for:
+- What it deliberately does not do:
 
 ### People involved
-| Person | Kind (owner, manager, does the work, customer, someone they know) | Uses Felesh? | What they need from it | From |
+| Person | Kind (owner, manager, does the work, customer, someone they know) | Uses Felesh, on what? | What they need to see first | From |
 |---|---|---|---|---|
 
 ## 3. Today
@@ -61,6 +62,11 @@ Number the items (P1, S1, J1, M1) and use the numbers to connect them. Never reu
 | S1 | When …, I want …, so I can … | P1 | must | [said] |
 
 ## 7. Journeys
+### From first contact to paid
+*Only for paid work. Otherwise write "Not for this package".*
+| Stage, in order | What moves it to the next stage | Where people come from, or get lost | From |
+|---|---|---|---|
+
 ### J1. <name>
 - Starts when:
 - Finished when:
@@ -86,8 +92,10 @@ Number the items (P1, S1, J1, M1) and use the numbers to connect them. Never reu
 | Thing | How it gets in (said, photo, typed, forwarded, by itself) | From where | From |
 |---|---|---|---|
 ### What they look at
-| They want to know | How often | What they do when it looks bad | From |
-|---|---|---|---|
+| They want to know | How it is counted today | Compared with | What they do when it looks bad | From |
+|---|---|---|---|---|
+### What they already reuse
+*Messages, forms, price lists, checklists.*
 
 ## 10. Their words
 *Words they use for things. Write the original, then the English meaning.*
@@ -109,8 +117,10 @@ Number the items (P1, S1, J1, M1) and use the numbers to connect them. Never reu
 
 ## 12. What matters most
 - The three things it must do first:
+- The one thing, if only one:
+- What would make their work or life grow:
 - What would make them stop using it:
-- What they have already tried or paid for:
+- What they have already tried or paid for, and why they stopped:
 - Others with the same need, and how they differ:
 
 ## 13. Later or not now
@@ -132,8 +142,18 @@ Number the items (P1, S1, J1, M1) and use the numbers to connect them. Never reu
 - Every moment points to a pain. If it doesn't, ask yourself where it came from, and mark it honestly.
 - Every "must" moment appears in a journey, or is listed under open questions.
 - Journeys is not empty if they described any flow, even when you never walked through it together. Lay out the steps they did mention, in order, and write "unknown" for the steps between.
-- Every screen serves a moment.
+- The one most important thing has a moment and a journey.
+- Every screen you showed has an entry in section 11 with its latest content and their latest reaction.
+- No open question is already answered elsewhere in the file, and one idea has the same mark everywhere.
+- Other people appear by role, never by name.
+- Devices are "unknown" unless they named the device for that moment. "The three things" comes only from an answer to that question.
+- If someone could be hurt when this goes wrong, section 8 says so in neutral words.
+- Every screen serves a moment, and shows what they last agreed, not an older version.
 - Every row has a mark, and nothing you suggested is marked `[said]`.
 - Nothing says that Felesh can or will do something. The file says what is needed.
-- No passwords, card or account numbers, and no private details about other people.
+- No passwords, card, account or phone numbers. No private details about anyone, the person included, that the design doesn't need. Check the quotes too.
+- Everything you told them you wrote down is in the file, including risks they accepted.
+- Every line of "wide first, then deep" is filled, or stands in open questions.
+- Every strong pain has a moment, a rule in section 8, or an open question. How a past tool made them feel is a rule in section 8.
+- For each `[said]` anywhere in the file, find their own sentence. If your option or warning came first, it is `[agreed]`. So does every step nobody walked through.
 - "In short" matches the rest of the file.

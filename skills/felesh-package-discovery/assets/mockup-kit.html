@@ -10,6 +10,7 @@
 *{box-sizing:border-box;margin:0;min-width:0}
 body{background:#e4e4df;color:var(--fg);font:15px/1.55 Vazirmatn,system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;min-height:100vh}
 button{font:inherit;color:inherit;background:none;border:0;text-align:start;cursor:pointer}
+.screen:focus{outline:0}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 [hidden]{display:none!important}
 .bar{background:#000;color:#fff;display:flex;gap:4px;overflow-x:auto;padding:8px 12px}
@@ -17,17 +18,18 @@ button{font:inherit;color:inherit;background:none;border:0;text-align:start;curs
 .bar button.on{background:#fff;color:#111}
 main{display:grid;place-items:center;padding:20px 12px}
 /* frames */
-.phone{width:min(390px,100%);height:780px;background:var(--paper);border:9px solid #0c0c0d;border-radius:48px;overflow:hidden}
-.phone .screen{height:100%;display:flex;flex-direction:column;padding:24px 14px 16px}
+.phone{width:min(390px,100%);height:min(780px,calc(100dvh - 92px));background:var(--paper);border:9px solid #0c0c0d;border-radius:48px;overflow:hidden}
+.phone .screen{height:100%;display:flex;flex-direction:column;padding:24px 14px 16px;overflow-y:auto}
 .phone .scroll{flex:1;overflow-y:auto;padding-bottom:12px}
 .panel{width:min(1180px,100%);min-height:680px;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 20px 50px -30px #0006}
-.panel .screen{display:grid;grid-template-columns:220px minmax(0,1fr);min-height:680px}
+.panel .screen{min-height:680px}.panel .screen:has(>.side){display:grid;grid-template-columns:220px minmax(0,1fr)}
 .side{background:#fafafa;border-inline-end:1px solid var(--line);padding:14px;display:flex;flex-direction:column;gap:4px}
 .side .item{padding:9px 10px;border-radius:9px;color:var(--soft-fg)}
 .side .item.on{background:#ececec;color:var(--fg);font-weight:600}
 .page{padding:26px}
 .cols{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px;align-items:start}
-@media(max-width:800px){.panel .screen,.cols{grid-template-columns:minmax(0,1fr)}.side{border-inline-end:0;border-bottom:1px solid var(--line)}}
+@media(max-width:500px){main{padding:0}.phone{width:100%;height:calc(100dvh - 48px);border:0;border-radius:0}}
+@media(max-width:800px){.panel .screen:has(>.side),.cols{grid-template-columns:minmax(0,1fr)}.side{border-inline-end:0;border-bottom:1px solid var(--line)}}
 /* pieces */
 .back{min-height:44px;padding:0 6px;color:var(--accent);font-weight:600}
 .hello{color:var(--soft-fg);font-size:14px;padding:0 6px}
@@ -95,7 +97,7 @@ h2{font-size:14px;font-weight:700;padding:16px 6px 8px}
 </div>
 <div class="panel">
   <section class="screen" id="month" data-title="The month (computer)">
-    <nav class="side"><button class="btn main wide" data-say="Listening…">Tell Felesh</button><button class="item" data-go="today">Today</button><button class="item on">The month</button><button class="item" data-say="This would open all students">Students</button></nav>
+    <nav class="side"><button class="btn main wide" data-say="Listening…">Tell Felesh</button><button class="item" data-go="today">Today</button><button class="item on" data-go="month">The month</button><button class="item" data-say="This would open all students">Students</button></nav>
     <div class="page"><p class="hello">January</p><h1>2 families have not paid yet</h1>
       <div class="cols"><div>
         <button class="row" data-say="This would open the reminder, ready to send"><span class="txt"><b>Parsa's family</b><small>9 days late, not reminded yet</small></span><span class="tag bad">Late</span></button>
@@ -112,11 +114,12 @@ function go(id){
   screens.forEach(s=>s.hidden=s.id!==id);
   document.querySelectorAll('.phone,.panel').forEach(f=>f.hidden=!f.querySelector('.screen:not([hidden])'));
   [...bar.children].forEach(b=>b.classList.toggle('on',b.dataset.go===id));
+  const s=document.getElementById(id);s.tabIndex=-1;s.focus({preventScroll:true});scrollTo(0,0);
 }
 function tell(t){say.textContent=t;say.hidden=false;clearTimeout(timer);timer=setTimeout(()=>say.hidden=true,2600)}
 screens.forEach(s=>{const b=document.createElement('button');b.textContent=s.dataset.title;b.dataset.go=s.id;bar.append(b)});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go],[data-say]');if(!b)return;if(b.dataset.say)tell(b.dataset.say);if(b.dataset.go)go(b.dataset.go)});
-go(screens[0].id);
+if(screens.length)go(screens[0].id);
 </script>
 </body>
 </html>
